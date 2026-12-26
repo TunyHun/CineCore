@@ -1,0 +1,4 @@
+2D|M001|Beyond the Horizon|Adventure|115
+3D|M002|Journey to Mars|Sci-Fi|145|2|Dolby Atmos
+2D|M003|A Summer Story|Romance|95
+3D|M004|Into the Deep|Action|130|3|DTS-X

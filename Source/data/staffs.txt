@@ -1,0 +1,3 @@
+E001|Nguyen Minh Khang|0900000011|Morning
+E002|Tran Hoang Linh|0900000012|Afternoon
+E003|Le Gia Huy|0900000013|Evening

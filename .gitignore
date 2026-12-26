@@ -1,0 +1,28 @@
+# Visual Studio cache
+.vs/
+
+# Build directories
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bin/
+obj/
+
+# Visual Studio user files
+*.user
+*.suo
+*.rsuser
+*.VC.db
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.dll
+*.lib
+
+# Temporary data
+data_tmp/
+data_backup/
