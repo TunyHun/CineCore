@@ -22,7 +22,7 @@ CineCore hỗ trợ quản lý khách hàng, nhân viên, phim, phòng chiếu, 
 - Quyền đọc và ghi tệp trong thư mục làm việc của chương trình.
 - Không cần cài đặt thư viện bổ sung, kết nối Internet hay thiết lập database.
 
-**Khởi chạy:** Giải nén toàn bộ tệp ZIP, mở tệp Solution (`.sln`) có sẵn bằng Visual Studio và nhấn **Ctrl + F5** để chạy chương trình. Không cần tạo lại project hoặc thêm thủ công các tệp mã nguồn.
+**Khởi chạy:** Mở tệp Solution (`.sln`) có sẵn bằng Visual Studio và nhấn **Ctrl + F5** để chạy chương trình.
 
 ## 2. Các chức năng
 
